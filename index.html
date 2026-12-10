@@ -29,7 +29,16 @@
           "logo": "https://redabogadoschile.cl/logo1.png",
           "email": "soporte@redabogadoschile.cl",
           "telephone": "+56953585758",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "telephone": "+56953585758",
+            "email": "soporte@redabogadoschile.cl",
+            "areaServed": "CL",
+            "availableLanguage": "es"
+          },
           "areaServed": { "@type": "Country", "name": "Chile" },
+          "subOrganization": { "@id": "https://redabogadoschile.cl/#legalservice" },
           "sameAs": [
             "https://wa.me/56953585758"
           ]
@@ -40,7 +49,8 @@
           "url": "https://redabogadoschile.cl/",
           "name": "Red Abogados Chile",
           "publisher": { "@id": "https://redabogadoschile.cl/#organization" },
-          "inLanguage": "es-CL"
+          "inLanguage": "es-CL",
+          "about": { "@id": "https://redabogadoschile.cl/#legalservice" }
         },
         {
           "@type": "LegalService",
@@ -55,8 +65,103 @@
           "image": "https://redabogadoschile.cl/logo1.png",
           "areaServed": [
             { "@type": "Country", "name": "Chile" },
-            { "@type": "AdministrativeArea", "name": "Región Metropolitana" },
-            { "@type": "AdministrativeArea", "name": "Región de Antofagasta" }
+            { "@type": "AdministrativeArea", "name": "Región Metropolitana de Santiago" },
+            { "@type": "AdministrativeArea", "name": "Región de Antofagasta" },
+            { "@type": "AdministrativeArea", "name": "Región de Atacama" },
+            { "@type": "AdministrativeArea", "name": "Región de Coquimbo" }
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "@id": "https://redabogadoschile.cl/#catalogo-servicios",
+            "name": "Servicios jurídicos por materia",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@id": "https://redabogadoschile.cl/#service-familia" } },
+              { "@type": "Offer", "itemOffered": { "@id": "https://redabogadoschile.cl/#service-laboral" } },
+              { "@type": "Offer", "itemOffered": { "@id": "https://redabogadoschile.cl/#service-civil" } },
+              { "@type": "Offer", "itemOffered": { "@id": "https://redabogadoschile.cl/#service-penal" } }
+            ]
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://redabogadoschile.cl/#service-familia",
+          "name": "Derecho de Familia",
+          "serviceType": "Divorcios, pensión de alimentos, cuidado personal y régimen de visitas",
+          "provider": { "@id": "https://redabogadoschile.cl/#legalservice" },
+          "areaServed": { "@type": "Country", "name": "Chile" }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://redabogadoschile.cl/#service-laboral",
+          "name": "Derecho Laboral",
+          "serviceType": "Despidos injustificados, tutela laboral, accidentes del trabajo y cobranza de finiquitos",
+          "provider": { "@id": "https://redabogadoschile.cl/#legalservice" },
+          "areaServed": { "@type": "Country", "name": "Chile" }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://redabogadoschile.cl/#service-civil",
+          "name": "Derecho Civil",
+          "serviceType": "Cobro de pagarés, tercerías, herencias, particiones y regularización de inmuebles",
+          "provider": { "@id": "https://redabogadoschile.cl/#legalservice" },
+          "areaServed": { "@type": "Country", "name": "Chile" }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://redabogadoschile.cl/#service-penal",
+          "name": "Derecho Penal",
+          "serviceType": "Defensa penal en tribunales de garantía y tribunales orales, atención 24/7",
+          "provider": { "@id": "https://redabogadoschile.cl/#legalservice" },
+          "areaServed": { "@type": "Country", "name": "Chile" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://redabogadoschile.cl/#faq",
+          "url": "https://redabogadoschile.cl/#preguntas-frecuentes",
+          "inLanguage": "es-CL",
+          "isPartOf": { "@id": "https://redabogadoschile.cl/#website" },
+          "about": { "@id": "https://redabogadoschile.cl/#legalservice" },
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Cuánto cobran los abogados en Chile?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Los honorarios dependen de la materia, la complejidad y la etapa del caso. En Red Abogados Chile la evaluación inicial es sin costo y los honorarios se acuerdan por escrito con el abogado asignado antes de iniciar cualquier gestión."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cómo hablar con un abogado gratis en Chile?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Puede escribirnos por WhatsApp al +56 9 5358 5758 o usar el selector de comuna y materia: la evaluación inicial de su caso es sin costo. Si su situación califica, también puede acudir a la Corporación de Asistencia Judicial de su región."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cómo se asigna el abogado según mi comuna?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usted indica su comuna y la materia legal (familia, laboral, civil o penal). Derivamos el caso a un abogado independiente de la red que litiga ante los tribunales de esa zona, por ejemplo en Santiago Centro, Ovalle, Copiapó, La Serena o Antofagasta."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿En cuánto tiempo responden una consulta?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Respondemos por WhatsApp en un plazo de hasta 2 horas hábiles. En urgencias penales, como una detención, el contacto es prioritario."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuánto demora un caso en los tribunales chilenos?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Depende de la materia y del tribunal. En materia penal, el control de detención se realiza dentro de las 24 horas de la detención; los juicios laborales, de familia y civiles se miden en meses, y los civiles complejos pueden superar el año. El abogado asignado le informa el plazo estimado de su caso."
+              }
+            }
           ]
         }
       ]
@@ -100,6 +205,40 @@
                     <p class="lead">
                         Accede hoy mismo a una red exclusiva de <strong>abogados especialistas independientes</strong> en Chile. Conectamos tu problema legal con un litigante experto cercano a tu comuna (familia, laboral, civil y penal), con protocolo de confidencialidad y respuesta prioritaria.
                     </p>
+
+                    <div class="hero-triage-card" id="triage" role="group" aria-labelledby="triage-title">
+                        <p class="triage-title" id="triage-title">Abogado asignado en 2 pasos</p>
+                        <div class="triage-fields">
+                            <div class="triage-field">
+                                <label class="triage-label" for="triage-comuna">1. Su comuna</label>
+                                <select id="triage-comuna" class="triage-select" autocomplete="off">
+                                    <option value="">Selecciona tu comuna...</option>
+                                    <option value="Santiago Centro">Santiago Centro</option>
+                                    <option value="Las Condes">Las Condes</option>
+                                    <option value="Providencia">Providencia</option>
+                                    <option value="Maipú">Maipú</option>
+                                    <option value="La Florida">La Florida</option>
+                                    <option value="Puente Alto">Puente Alto</option>
+                                    <option value="La Serena">La Serena</option>
+                                    <option value="Ovalle">Ovalle</option>
+                                    <option value="Copiapó">Copiapó</option>
+                                    <option value="Antofagasta">Antofagasta</option>
+                                </select>
+                            </div>
+                            <div class="triage-field">
+                                <label class="triage-label" for="triage-materia">2. Materia legal</label>
+                                <select id="triage-materia" class="triage-select" autocomplete="off">
+                                    <option value="">Materia legal...</option>
+                                    <option value="Laboral">Laboral (Despido / Accidente)</option>
+                                    <option value="Familia">Familia (Divorcio / Pensión)</option>
+                                    <option value="Civil">Civil y Herencias</option>
+                                    <option value="Penal">Penal (Urgencias 24/7)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="button" id="triage-btn" class="btn btn-primary btn-block">Conectar con Abogado Asignado</button>
+                        <p class="triage-error" id="triage-error" role="alert" hidden>Seleccione su comuna y la materia legal para continuar.</p>
+                    </div>
                     
                     <div class="check-list-improved">
                         <span><i class="icon-check">✓</i> Solidez Institucional</span>
@@ -169,26 +308,47 @@
             </div>
         </section>
         
-        <section class="section section-services" id="ciudades" style="padding: 80px 0 40px; background: #f8f9fb; border-bottom: 1px solid #eee;">
+
+        <section class="aeo-summary container" id="guia-legal" aria-labelledby="guia-legal-titulo">
+            <h2 class="h2-improved" id="guia-legal-titulo">¿Cómo contratar un abogado en Chile y cuánto cuesta una asesoría legal?</h2>
+            <p class="aeo-answer">Para contratar un abogado en Chile, defina la materia (familia, laboral, civil o penal) y su comuna: nosotros le asignamos un litigante que actúa ante el tribunal que corresponde. La evaluación inicial es sin costo y orientativa; los honorarios se pactan por escrito antes de comenzar. Verifique su título en el Poder Judicial.</p>
+            <div class="table-scroll" role="region" aria-labelledby="guia-legal-caption" tabindex="0">
+                <table class="table-legal-pricing">
+                    <caption id="guia-legal-caption">Tribunal competente, honorarios y plazos referenciales por materia jurídica</caption>
+                    <thead>
+                        <tr><th scope="col">Materia Jurídica</th><th scope="col">Tribunal Competente</th><th scope="col">Modalidad de Honorarios</th><th scope="col">Tiempo Promedio</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Laboral</th><td>Juzgados de Letras del Trabajo y Juzgados de Cobranza Laboral y Previsional</td><td>Pactados por escrito según lo reclamado y la etapa del juicio</td><td>Meses desde la demanda (procedimiento concentrado)</td></tr>
+                        <tr><th scope="row">Familia</th><td>Juzgados de Familia</td><td>Pactados por escrito según el trámite: mutuo acuerdo, unilateral o alimentos</td><td>Mutuo acuerdo: más breve. Unilateral: varios meses</td></tr>
+                        <tr><th scope="row">Civil</th><td>Juzgados Civiles; Corte de Apelaciones en segunda instancia</td><td>Pactados por escrito según la cuantía y la etapa del juicio</td><td>Juicios ejecutivos: meses. Ordinarios complejos: más de un año</td></tr>
+                        <tr><th scope="row">Penal</th><td>Juzgados de Garantía y Tribunales de Juicio Oral en lo Penal</td><td>Pactados por escrito según la gravedad del delito y la etapa procesal</td><td>Control de detención en 24 horas; juicio oral en meses</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="aeo-note">Información referencial: el abogado asignado confirma tribunal, honorarios y plazo según su caso.</p>
+        </section>
+
+        <section class="section section-services section-cities" id="ciudades">
             <div class="container">
-                <div class="section-head-premium" style="margin-bottom: 40px;">
+                <div class="section-head-premium">
                     <span class="section-subtitle">Cobertura local</span>
                     <h2 class="h2-improved">Abogados por comuna en Chile</h2>
                     <p>Páginas con contenido y FAQ específicos para mejorar tu búsqueda local. Si no ves tu comuna, igual te asignamos por región desde el formulario.</p>
-                    <p class="cobertura-context">Si su caso está en el norte o en la capital, consulte <a href="/abogados-en-copiapo.html">abogados en Copiapó</a>, <a href="/abogados-en-santiago-centro.html">abogados en Santiago Centro</a>, <a href="/abogados-en-ovalle.html">abogados en Ovalle</a>, <a href="/abogados-en-puente-alto.html">abogados en Puente Alto</a> y <a href="/abogados-en-la-serena.html">abogados en La Serena</a>.</p>
+                    <p class="cobertura-context">Cada sede judicial concentra materias distintas: en <a href="/abogados-en-santiago-centro.html">Santiago Centro</a> están la Corte de Apelaciones y los tribunales de garantía; en <a href="/abogados-en-ovalle.html">Ovalle</a>, el Juzgado de Familia y los tribunales civiles del Limarí; en <a href="/abogados-en-copiapo.html">Copiapó</a>, los tribunales de garantía y orales de Atacama; y en <a href="/abogados-en-puente-alto.html">Puente Alto</a> y <a href="/abogados-en-la-florida.html">La Florida</a>, los juzgados de familia del sector sur oriente de Santiago. En la capital regional de Coquimbo, consulte <a href="/abogados-en-la-serena.html">La Serena</a>.</p>
                 </div>
                 <nav aria-label="Abogados por comuna">
-                    <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 14px 20px; justify-content: center;">
-                        <li><a style="color: var(--primary-deep); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--accent-gold); padding-bottom: 2px;" href="https://redabogadoschile.cl/abogados-en-antofagasta.html">Abogados en Antofagasta</a></li>
-                        <li><a style="color: var(--primary-deep); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--accent-gold); padding-bottom: 2px;" href="https://redabogadoschile.cl/abogados-en-la-florida.html">Abogados en La Florida</a></li>
-                        <li><a style="color: var(--primary-deep); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--accent-gold); padding-bottom: 2px;" href="https://redabogadoschile.cl/abogados-en-las-condes.html">Abogados en Las Condes</a></li>
-                        <li><a style="color: var(--primary-deep); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--accent-gold); padding-bottom: 2px;" href="https://redabogadoschile.cl/abogados-en-maipu.html">Abogados en Maipú</a></li>
-                        <li><a style="color: var(--primary-deep); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--accent-gold); padding-bottom: 2px;" href="https://redabogadoschile.cl/abogados-en-providencia.html">Abogados en Providencia</a></li>
-                        <li><a style="color: var(--primary-deep); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--accent-gold); padding-bottom: 2px;" href="https://redabogadoschile.cl/abogados-en-santiago-centro.html">Abogados en Santiago Centro</a></li>
-                        <li><a style="color: var(--primary-deep); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--accent-gold); padding-bottom: 2px;" href="https://redabogadoschile.cl/abogados-en-puente-alto.html">Abogados en Puente Alto</a></li>
-                        <li><a style="color: var(--primary-deep); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--accent-gold); padding-bottom: 2px;" href="https://redabogadoschile.cl/abogados-en-ovalle.html">Abogados en Ovalle</a></li>
-                        <li><a style="color: var(--primary-deep); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--accent-gold); padding-bottom: 2px;" href="https://redabogadoschile.cl/abogados-en-la-serena.html">Abogados en La Serena</a></li>
-                        <li><a style="color: var(--primary-deep); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--accent-gold); padding-bottom: 2px;" href="https://redabogadoschile.cl/abogados-en-copiapo.html">Abogados en Copiapó</a></li>
+                    <ul class="comuna-grid">
+                        <li class="comuna-card"><a href="/abogados-en-ovalle.html">Abogados en Ovalle (Tribunales de Familia y Civiles del Limarí)</a><p>Divorcio, pensiones, regularización de terrenos y herencias ante el Juzgado de Familia y los tribunales civiles locales.</p></li>
+                        <li class="comuna-card"><a href="/abogados-en-santiago-centro.html">Abogados en Santiago Centro (Corte y Tribunales de Garantía)</a><p>Litigios civiles, defensa penal y querellas en el centro judicial del país.</p></li>
+                        <li class="comuna-card"><a href="/abogados-en-copiapo.html">Abogados en Copiapó (Derecho Minero y Laboral Atacama)</a><p>Accidentes del trabajo, contratos industriales y defensa penal ante el juzgado de garantía y los tribunales orales.</p></li>
+                        <li class="comuna-card"><a href="/abogados-en-puente-alto.html">Abogados en Puente Alto</a><p>Familia, urgencias penales 24/7 y defensa de trabajadores en el sector sur oriente.</p></li>
+                        <li class="comuna-card"><a href="/abogados-en-la-florida.html">Abogados en La Florida</a><p>Alimentos ante juzgados de familia, conflictos laborales y copropiedad inmobiliaria.</p></li>
+                        <li class="comuna-card"><a href="/abogados-en-antofagasta.html">Abogados en Antofagasta</a><p>Derecho laboral minero, accidentes en faena y empresas contratistas.</p></li>
+                        <li class="comuna-card"><a href="/abogados-en-la-serena.html">Abogados en La Serena</a><p>Despidos y acoso laboral ante los juzgados del trabajo; divorcio ante el juzgado de familia.</p></li>
+                        <li class="comuna-card"><a href="/abogados-en-las-condes.html">Abogados en Las Condes</a><p>Familia, laboral y civil de alto patrimonio.</p></li>
+                        <li class="comuna-card"><a href="/abogados-en-providencia.html">Abogados en Providencia</a><p>Familia, civil e inmobiliario.</p></li>
+                        <li class="comuna-card"><a href="/abogados-en-maipu.html">Abogados en Maipú</a><p>Familia, laboral y civil con consulta sin costo inicial.</p></li>
                     </ul>
                 </nav>
             </div>
@@ -240,15 +400,15 @@
                         </div>
                         <div class="commitment-grid">
                             <div class="commitment-item-premium">
-                                <h4><i class="icon-point">♦</i> Red Nacional Seleccionada</h4>
+                                <h3><i class="icon-point">♦</i> Red Nacional Seleccionada</h3>
                                 <p>No somos un directorio. Solo admitimos abogados con trayectoria verificada en Chile.</p>
                             </div>
                             <div class="commitment-item-premium">
-                                <h4><i class="icon-point">♦</i> Protocolo de Confidencialidad 100%</h4>
+                                <h3><i class="icon-point">♦</i> Protocolo de Confidencialidad 100%</h3>
                                 <p>Su caso y datos están protegidos por el secreto profesional más riguroso.</p>
                             </div>
                             <div class="commitment-item-premium">
-                                <h4><i class="icon-point">♦</i> Respuesta y Asignación Ágil</h4>
+                                <h3><i class="icon-point">♦</i> Respuesta y Asignación Ágil</h3>
                                 <p>Evaluamos su caso en tiempo récord y lo conectamos con el especialista adecuado.</p>
                             </div>
                         </div>
@@ -256,6 +416,48 @@
                     <div class="commitment-image">
                         <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=500&q=80" loading="lazy" alt="Compromiso Legal" />
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-faq" id="preguntas-frecuentes" aria-labelledby="faq-titulo">
+            <div class="container">
+                <div class="section-head-premium">
+                    <span class="section-subtitle">Preguntas frecuentes</span>
+                    <h2 class="h2-improved" id="faq-titulo">Preguntas Frecuentes sobre Abogados en Chile</h2>
+                    <p>Respuestas directas sobre costos, asignación por comuna y plazos.</p>
+                </div>
+                <div class="faq-accordion">
+                    <details class="faq-premium-item">
+                        <summary>¿Cuánto cobran los abogados en Chile?</summary>
+                        <div class="faq-premium-content">
+                            <p>Los honorarios dependen de la materia, la complejidad y la etapa del caso. En Red Abogados Chile la evaluación inicial es sin costo y los honorarios se acuerdan por escrito con el abogado asignado antes de iniciar cualquier gestión.</p>
+                        </div>
+                    </details>
+                    <details class="faq-premium-item">
+                        <summary>¿Cómo hablar con un abogado gratis en Chile?</summary>
+                        <div class="faq-premium-content">
+                            <p>Puede escribirnos por WhatsApp al +56 9 5358 5758 o usar el selector de comuna y materia: la evaluación inicial de su caso es sin costo. Si su situación califica, también puede acudir a la Corporación de Asistencia Judicial de su región.</p>
+                        </div>
+                    </details>
+                    <details class="faq-premium-item">
+                        <summary>¿Cómo se asigna el abogado según mi comuna?</summary>
+                        <div class="faq-premium-content">
+                            <p>Usted indica su comuna y la materia legal (familia, laboral, civil o penal). Derivamos el caso a un abogado independiente de la red que litiga ante los tribunales de esa zona, por ejemplo en Santiago Centro, Ovalle, Copiapó, La Serena o Antofagasta.</p>
+                        </div>
+                    </details>
+                    <details class="faq-premium-item">
+                        <summary>¿En cuánto tiempo responden una consulta?</summary>
+                        <div class="faq-premium-content">
+                            <p>Respondemos por WhatsApp en un plazo de hasta 2 horas hábiles. En urgencias penales, como una detención, el contacto es prioritario.</p>
+                        </div>
+                    </details>
+                    <details class="faq-premium-item">
+                        <summary>¿Cuánto demora un caso en los tribunales chilenos?</summary>
+                        <div class="faq-premium-content">
+                            <p>Depende de la materia y del tribunal. En materia penal, el control de detención se realiza dentro de las 24 horas de la detención; los juicios laborales, de familia y civiles se miden en meses, y los civiles complejos pueden superar el año. El abogado asignado le informa el plazo estimado de su caso.</p>
+                        </div>
+                    </details>
                 </div>
             </div>
         </section>
@@ -269,14 +471,14 @@
             </div>
             
             <div class="footer-col-links">
-                <h4>Especialidades</h4>
+                <h3>Especialidades</h3>
                 <ul>
                     <li><a href="#areas-practica">Derecho de Familia</a></li>
                     <li><a href="#areas-practica">Derecho Laboral</a></li>
                     <li><a href="#areas-practica">Derecho Civil</a></li>
                     <li><a href="#areas-practica">Derecho Penal</a></li>
                 </ul>
-                <h4 style="margin-top: 28px;">Abogados por ciudad</h4>
+                <h3 style="margin-top: 28px;">Abogados por ciudad</h3>
                 <ul>
                     <li><a href="https://redabogadoschile.cl/abogados-en-antofagasta.html">Antofagasta</a></li>
                     <li><a href="https://redabogadoschile.cl/abogados-en-la-florida.html">La Florida</a></li>
@@ -292,17 +494,17 @@
             </div>
             
             <div class="footer-col-contact">
-                <h4>Dirección Central y Cobertura:</h4>
+                <h3>Dirección Central y Cobertura:</h3>
                 <p>Plataforma Nacional con base en Santiago y Ovalle, Coquimbo, Chile.</p>
-                <h4>Correo Oficial:</h4>
+                <h3>Correo Oficial:</h3>
                 <p><a href="mailto:soporte@redabogadoschile.cl">soporte@redabogadoschile.cl</a></p>
-                <h4>Teléfono y WhatsApp:</h4>
+                <h3>Teléfono y WhatsApp:</h3>
                 <p><a href="https://wa.me/56953585758?text=Hola,%20vengo%20de%20la%20web,%20necesito%20asesor%C3%ADa%20legal%20en%20Chile" target="_blank" rel="noopener noreferrer" class="accent-link">+56 9 5358 5758</a></p>
                 <p class="footer-wa-note">Canal WhatsApp oficial y único de Red Abogados Chile.</p>
             </div>
             
             <div class="footer-col-recursos">
-                <h4>Recursos Oficiales</h4>
+                <h3>Recursos Oficiales</h3>
                 <ul>
                     <li><a href="https://www.pjud.cl" target="_blank" rel="noopener noreferrer">Poder Judicial</a></li>
                     <li><a href="https://www.dt.gob.cl" target="_blank" rel="noopener noreferrer">Dirección del Trabajo</a></li>
@@ -312,7 +514,7 @@
             </div>
             
             <div class="footer-col-legal">
-                <h4>Transparencia</h4>
+                <h3>Transparencia</h3>
                 <ul>
                     <li><a href="politica-privacidad.html">Política de Privacidad</a></li>
                     <li><a href="politica-privacidad.html">Términos de Servicio</a></li>
@@ -328,6 +530,48 @@
             </div>
         </div>
     </footer>
+
+    <script>
+    // Selector de triage: un solo clic arma el mensaje de WhatsApp con comuna y materia.
+    (function () {
+      var comuna = document.getElementById('triage-comuna');
+      var materia = document.getElementById('triage-materia');
+      var btn = document.getElementById('triage-btn');
+      var error = document.getElementById('triage-error');
+      if (!comuna || !materia || !btn) return;
+
+      function clearError() {
+        error.hidden = true;
+        comuna.removeAttribute('aria-invalid');
+        materia.removeAttribute('aria-invalid');
+      }
+      comuna.addEventListener('change', clearError);
+      materia.addEventListener('change', clearError);
+
+      btn.addEventListener('click', function () {
+        var c = comuna.value;
+        var m = materia.value;
+        if (!c || !m) {
+          // aria-invalid + role=alert: lectores de pantalla anuncian el fallo sin mover el foco por la fuerza.
+          error.hidden = false;
+          if (!c) comuna.setAttribute('aria-invalid', 'true');
+          if (!m) materia.setAttribute('aria-invalid', 'true');
+          (!c ? comuna : materia).focus();
+          return;
+        }
+        clearError();
+        if (window.gtag) {
+          window.gtag('event', 'generate_lead', { method: 'triage_whatsapp', comuna: c, materia: m });
+        }
+        // window.open sincrónico dentro del click: evita el bloqueo de pop-ups en móvil.
+        window.open(
+          'https://wa.me/56953585758?text=' + encodeURIComponent('Hola, necesito abogado especialista en ' + m + ' en la comuna de ' + c),
+          '_blank',
+          'noopener'
+        );
+      });
+    })();
+    </script>
 
     <!--
       Medición de contacto: el repositorio no tiene ID de GA4 ni GTM.
