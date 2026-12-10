@@ -245,3 +245,44 @@ h1, h2, h3, h4 { color: var(--primary-deep); font-weight: 700; margin-top: 0; }
 .comuna-card p { margin: 8px 0 0; font-size: 0.92rem; line-height: 1.6; color: var(--text-light); }
 @media (min-width: 640px) { .comuna-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1000px) { .comuna-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ============================================================
+   CONVERSIÓN: barra de contacto móvil, acciones hero, mallas
+   Mobile-first: la barra es base; se oculta desde 769px.
+   ============================================================ */
+
+.mobile-sticky-bar { position: fixed; left: 0; bottom: 0; width: 100%; display: flex; z-index: 9999; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); padding-bottom: env(safe-area-inset-bottom); background: var(--primary-deep); }
+.mobile-sticky-bar a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 10px; min-height: 48px; box-sizing: border-box; text-align: center; font-weight: 700; font-size: 0.95rem; text-decoration: none; }
+.mobile-sticky-bar svg { flex: none; }
+/* Texto oscuro sobre verde WhatsApp: el blanco sobre #25d366 no pasa contraste AA. */
+.sticky-btn-wa { background: #25d366; color: #04210f; }
+.sticky-btn-phone { background: var(--primary-deep); color: var(--white); }
+/* Reserva espacio para que la barra no tape el footer ni el contenido final. */
+body:has(.mobile-sticky-bar) { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
+/* El botón flotante "Solicitar evaluación" competía por la misma esquina inferior. */
+body:has(.mobile-sticky-bar) .form-float { bottom: calc(72px + env(safe-area-inset-bottom)); }
+@media (min-width: 769px) {
+    .mobile-sticky-bar { display: none; }
+    body:has(.mobile-sticky-bar) { padding-bottom: 0; }
+    body:has(.mobile-sticky-bar) .form-float { bottom: 16px; }
+}
+
+.hero-actions { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+.hero-actions .btn { width: 100%; }
+.btn-wa { background-color: #25d366; color: #04210f; }
+.btn-wa:hover { background-color: #1fb457; transform: translateY(-2px); }
+@media (min-width: 640px) {
+    .hero-actions { flex-direction: row; flex-wrap: wrap; }
+    .hero-actions .btn { width: auto; }
+}
+
+.regional-network { padding: 40px 0; background: #f8f9fb; border-top: 1px solid #eee; border-bottom: 1px solid #eee; }
+.regional-network h3 { margin: 0 0 12px; font-size: 1.3rem; }
+.regional-network p { margin: 0; max-width: 860px; line-height: 1.7; color: var(--text-main); }
+.regional-network a, .comunas-rm a { color: var(--primary-deep); font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent-gold); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.regional-network a:hover, .comunas-rm a:hover { color: var(--accent-gold-hover); }
+
+.comunas-rm { padding-top: 40px; padding-bottom: 48px; }
+.comunas-rm h2 { margin: 0 0 14px; font-size: 1.3rem; }
+.comunas-rm ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.comunas-rm li { padding: 8px 16px; background: var(--white); border: 1px solid rgba(212,175,55,0.35); border-radius: 100px; }

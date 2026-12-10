@@ -203,6 +203,12 @@
             </div>
         </section>
 
+        <section class="regional-network" aria-labelledby="red-norte-titulo">
+            <div class="container">
+                <h3 id="red-norte-titulo">Red de Litigación Norte Grande y Atacama</h3>
+                <p>Coordinamos defensas corporativas y laborales entre los principales polos mineros del norte. Si su faena o litigio corresponde a regiones vecinas, revise nuestros litigantes en <a href="abogados-en-copiapo.html">abogados en Copiapó</a> y <a href="abogados-en-la-serena.html">abogados en La Serena</a>.</p>
+            </div>
+        </section>
         <section class="section-faq" id="faq-antofagasta" aria-labelledby="faq-titulo-anf">
             <div class="container">
                 <div class="section-head-premium" style="margin-bottom: 60px;">
@@ -364,5 +370,24 @@
     })();
     </script>
 
+    <nav class="mobile-sticky-bar" aria-label="Contacto rápido">
+        <a href="https://wa.me/56953585758?text=Hola,%20necesito%20consulta%20legal%20urgente%20en%20Antofagasta" target="_blank" rel="noopener" class="sticky-btn-wa"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+        <a href="tel:+56953585758" class="sticky-btn-phone"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Llamar</a>
+    </nav>
+    <script>
+    /* Delegación por selector: cubre la barra y los CTAs tel/wa del cuerpo con los mismos nombres de evento. */
+    (function () {
+        window.dataLayer = window.dataLayer || [];
+        document.querySelectorAll('a[href^="tel:"], a[href*="wa.me"]').forEach(function (link) {
+            link.addEventListener('click', function () {
+                window.dataLayer.push({
+                    event: this.href.indexOf('wa.me') > -1 ? 'click_whatsapp' : 'click_telefono',
+                    click_text: this.textContent.trim(),
+                    page_path: window.location.pathname
+                });
+            });
+        });
+    })();
+    </script>
 </body>
 </html>

@@ -121,7 +121,10 @@
                         <span><i class="icon-check">✓</i> Defensa Penal Compleja</span>
                         <span><i class="icon-check">✓</i> Querellas y Gestiones</span>
                     </div>
-                    <div class="hero-cta"><a class="btn btn-primary" href="#contacto">Solicitar evaluación sin costo</a></div>
+                    <div class="hero-actions">
+                        <a href="tel:+56953585758" class="btn btn-primary">Llamar Urgencia Penal 24/7</a>
+                        <a href="https://wa.me/56953585758?text=Consulta%20abogado%20Santiago%20Centro" target="_blank" rel="noopener" class="btn btn-wa">WhatsApp Inmediato</a>
+                    </div>
                     <p class="cta-trust-micro">Evaluación inicial de viabilidad sin costo bajo estricta reserva legal.</p>
                     </div>
                 </div>
@@ -211,6 +214,25 @@
             </div>
         </section>
 
+        <section class="aeo-summary container" id="tribunales-santiago-centro" aria-labelledby="tribunales-titulo">
+            <h2 class="h2-improved" id="tribunales-titulo">Tribunales de Santiago Centro que cubrimos</h2>
+            <p class="aeo-answer">Si lo detuvieron o lo citaron a declarar, llame ahora: la defensa penal parte en la audiencia de control de detención. Para causas civiles y recursos ante la Corte de Apelaciones, asignamos un litigante que opera en estas sedes.</p>
+            <div class="table-scroll" role="region" aria-labelledby="tribunales-caption" tabindex="0">
+                <table class="table-legal-pricing">
+                    <caption id="tribunales-caption">Sedes judiciales del centro de Santiago y materias que atendemos en cada una</caption>
+                    <thead>
+                        <tr><th scope="col">Sede</th><th scope="col">Tribunales</th><th scope="col">Materias Atendidas</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Centro de Justicia (Av. Pedro Montt)</th><td>Juzgados de Garantía, Tribunales de Juicio Oral en lo Penal y Fiscalías Centro Norte y Centro Sur</td><td>Control de detención, formalización, medidas cautelares, querellas y juicio oral</td></tr>
+                        <tr><th scope="row">Juzgados Civiles (Huérfanos)</th><td>1° a 30° Juzgado Civil de Santiago</td><td>Cobros ejecutivos, demandas civiles, indemnizaciones y nulidades de contrato</td></tr>
+                        <tr><th scope="row">Corte de Apelaciones de Santiago</th><td>Salas de la Corte de Apelaciones</td><td>Apelaciones, recursos de protección y recursos de amparo</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="aeo-note">Información referencial: el abogado asignado confirma el tribunal competente según su caso.</p>
+        </section>
+
         <section class="section-faq" id="faq-santiago-centro" aria-labelledby="faq-titulo-sc">
             <div class="container">
                 <div class="section-head-premium" style="margin-bottom: 60px;">
@@ -278,6 +300,17 @@
                 </div>
             </div>
         </section>
+
+        <nav class="comunas-rm container" aria-labelledby="comunas-rm-titulo">
+            <h2 id="comunas-rm-titulo">Otras comunas de la Región Metropolitana</h2>
+            <ul>
+                <li><a href="abogados-en-providencia.html">Abogados en Providencia</a></li>
+                <li><a href="abogados-en-las-condes.html">Abogados en Las Condes</a></li>
+                <li><a href="abogados-en-maipu.html">Abogados en Maipú</a></li>
+                <li><a href="abogados-en-la-florida.html">Abogados en La Florida</a></li>
+                <li><a href="abogados-en-puente-alto.html">Abogados en Puente Alto</a></li>
+            </ul>
+        </nav>
     </main>
 
     <footer class="premium-footer">
@@ -372,5 +405,24 @@
     })();
     </script>
 
+    <nav class="mobile-sticky-bar" aria-label="Contacto rápido">
+        <a href="https://wa.me/56953585758?text=Hola,%20necesito%20consulta%20legal%20urgente%20en%20Santiago%20Centro" target="_blank" rel="noopener" class="sticky-btn-wa"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+        <a href="tel:+56953585758" class="sticky-btn-phone"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Llamar</a>
+    </nav>
+    <script>
+    /* Delegación por selector: cubre la barra y los CTAs tel/wa del cuerpo con los mismos nombres de evento. */
+    (function () {
+        window.dataLayer = window.dataLayer || [];
+        document.querySelectorAll('a[href^="tel:"], a[href*="wa.me"]').forEach(function (link) {
+            link.addEventListener('click', function () {
+                window.dataLayer.push({
+                    event: this.href.indexOf('wa.me') > -1 ? 'click_whatsapp' : 'click_telefono',
+                    click_text: this.textContent.trim(),
+                    page_path: window.location.pathname
+                });
+            });
+        });
+    })();
+    </script>
 </body>
 </html>
